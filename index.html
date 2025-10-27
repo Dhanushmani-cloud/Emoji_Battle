@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emoji Battle ⚔️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>⚔️ Emoji Battle</h1>
+
+    <div class="battle-area">
+      <div class="player">
+        <h2>You</h2>
+        <div id="player-emoji" class="emoji">🙂</div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="computer">
+        <h2>Computer</h2>
+        <div id="computer-emoji" class="emoji">🤖</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button onclick="play('🔥')">🔥 Fire</button>
+      <button onclick="play('💧')">💧 Water</button>
+      <button onclick="play('🌱')">🌱 Leaf</button>
+    </div>
+
+    <h2 id="result">Choose your emoji to start the battle!</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
